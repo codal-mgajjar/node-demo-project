@@ -1,0 +1,24 @@
+{
+  "name": "jotter",
+  "version": "0.1.0",
+  "description": "Tiny notes app - CLI + HTTP API. Built while learning Node.js fundamentals.",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "jot": "./bin/jot.js"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test",
+    "play:loop": "node playground/01-event-loop.js",
+    "play:promises": "node playground/02-promises.js",
+    "play:async": "node playground/03-async-await.js",
+    "play:modules": "node playground/04-modules.js"
+  },
+  "engines": {
+    "node": ">=20.11"
+  },
+  "keywords": ["notes", "cli", "learning"],
+  "license": "MIT"
+}
